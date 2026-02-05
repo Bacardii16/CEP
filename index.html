@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Help Directory</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">🚨 Emergency Help Directory</div>
+
+<!-- Search -->
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search emergency service..." onkeyup="searchCards()">
+</div>
+
+<!-- Cards -->
+<div class="card-container" id="cardContainer">
+
+<div class="card">
+<h3>🚓 Police</h3>
+<p>Emergency Police Service</p>
+<button onclick="callNumber('100')">Call 100</button>
+</div>
+
+<div class="card">
+<h3>🚑 Ambulance</h3>
+<p>Medical Emergency</p>
+<button onclick="callNumber('102')">Call 102</button>
+</div>
+
+<div class="card">
+<h3>🔥 Fire Brigade</h3>
+<p>Fire Emergency Service</p>
+<button onclick="callNumber('101')">Call 101</button>
+</div>
+
+<div class="card">
+<h3>👩 Women Helpline</h3>
+<p>Women Safety Support</p>
+<button onclick="callNumber('1091')">Call 1091</button>
+</div>
+
+<div class="card">
+<h3>👶 Child Helpline</h3>
+<p>Child Protection Support</p>
+<button onclick="callNumber('1098')">Call 1098</button>
+</div>
+
+<div class="card">
+<h3>💻 Cyber Crime</h3>
+<p>Online Fraud & Cyber Crime</p>
+<button onclick="callNumber('1930')">Call 1930</button>
+</div>
+
+<div class="card">
+<h3>🌪 Disaster Helpline</h3>
+<p>National Disaster Service</p>
+<button onclick="callNumber('108')">Call 108</button>
+</div>
+
+<div class="card">
+<h3>👴 Senior Citizen Helpline</h3>
+<p>Elder Support Service</p>
+<button onclick="callNumber('14567')">Call 14567</button>
+</div>
+
+</div>
+
+<!-- Action Buttons -->
+<div class="action-buttons">
+
+<button class="hospital-btn" onclick="findHospitals()">
+🏥 Nearby Hospitals
+</button>
+
+<button class="police-btn" onclick="findPolice()">
+🚓 Nearby Police
+</button>
+
+<button class="sos-btn" onclick="sendSOS()">
+🚨 SOS
+</button>
+
+</div>
+
+<footer>
+Every Life Matters © 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
